@@ -1,0 +1,50 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: f6867171-591f-4c2a-8377-e5205a556f66
+  title: SQL Lab в JupyterLab
+  description: >-
+    Интерактивный учебный конспект по SQL и MySQL (база Sakila)
+    на базе книги Алана Болье "Изучаем SQL" в JupyterLab и JupySQL.
+  # authors:
+  #   - name: Alex Smirnov
+  #     url: https://magus1968.github.io/Portfolio/
+  #     github: magus1968
+  license: MIT
+  numbering:
+    table: false
+  references:
+    myst-guide: https://mystmd.org/guide
+    jb: https://jupyterbook.org/stable
+  plugins:
+    - plugins/myst-lightbox.mjs
+
+  github: magus1968/learning-sql
+
+# Table of Contents вынесен отдельно
+extends:
+  - toc.yml
+
+site:
+  # template: book-theme
+  # После выпуска myst-theme 2.0.0 зафиксирована стабильная версия 1.4.1
+  template: https://github.com/myst-templates/book-theme/archive/23f2df5.zip
+  # actions:
+    # - title: Портфолио
+      # url: https://magus1968.github.io/Portfolio/
+  options:
+    favicon: assets/site_logo.png # favicon.ico
+    logo: assets/site_logo.png
+    logo_text: SQL Lab в JupyterLab
+  # Навигация: ссылки – это веб-путь (URL-маршрут) внутри сгенерированного
+  # сайта /website-metadata, а не физический путь к файлу /path/to/document
+  # nav:
+    # - title: About
+    #   url: /about-summary
+    # - title: Быстрый старт
+    #   children:
+    #   - title: Исходные данные
+    #     url: /intro0-source
+    #   - title: Настройка рабочего пространства
+    #     url: /intro1-environment
+  # domains: []
