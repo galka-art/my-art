@@ -1,64 +1,45 @@
 version: 1
 project:
   toc:
-    # The Landing page
-    - file: docs/intro.md
-    # Get started
-    - title: Быстрый старт
-      file: docs/intro/intro-about.md      # Dropdown menu
+    # Фойе (главная страница)
+    - file: gallery/index.md
+
+    # Проход 1: Акварель
+    - title: Акварель
+      file: gallery/watercolor.md
       children:
-        - file: docs/intro/intro0-source.md
-        - file: docs/intro/intro1-environment.md
-        - file: docs/intro/intro2-project.md
-        - file: docs/intro/intro3-start.md
-        - file: docs/intro/intro4-git.md
-        - file: docs/intro/intro5-deploy.md
-        - file: docs/intro/daily-workflow.md
-    # Advanced Setup
-    - title: Advanced Setup
-      file: docs/adv/adv-about.md          # Dropdown menu
+        - title: Море
+          file: gallery/watercolor/sea.md
+        - title: Пейзаж
+          file: gallery/watercolor/landscape.md
+        - title: Архитектура
+          file: gallery/watercolor/architecture.md
+        - title: Санкт-Петербург
+          file: gallery/watercolor/spb.md
+        - title: Венеция
+          file: gallery/watercolor/venice.md
+
+    # Проход 2: Графика
+    - title: Графика
+      file: gallery/graphics.md
       children:
-        - file: docs/adv/mysql-setup.md
-        - file: docs/adv/sql-in-jupyterlab.ipynb
-        - file: docs/adv/sql-benchmarking.md
-        - file: docs/adv/vscode-vs-jupyterlab.ipynb
-        - file: docs/adv/gitverse-vs-github.md
-    # Chapters
-    - title: Главы
-      file: docs/chapters/ch-about.md      # Dropdown menu
-      children:
-        - title: Глава 2. Создание и наполнение базы данных
-          file: docs/chapters/ch02.ipynb
-        - title: Глава 3. Запросы
-          file: docs/chapters/ch03.ipynb
-        - title: Глава 4. Фильтрация
-          file: docs/chapters/ch04.ipynb
-        - title: Глава 5. Запросы к нескольким таблицам
-          file: docs/chapters/ch05.ipynb
-        - title: Глава 6. Работа с множествами
-          file: docs/chapters/ch06.ipynb
-        - title: Глава 7. Генерация, обработка и преобразование данных
-          file: docs/chapters/ch07.ipynb
-        - title: Глава 8. Группировка и агрегация
-          file: docs/chapters/ch08.ipynb
-        - title: Глава 9. Подзапросы
-          file: docs/chapters/ch09.ipynb
-        - title: Глава 10. Соединения
-          file: docs/chapters/ch10.ipynb
-        - title: Глава 11. Условная логика
-          file: docs/chapters/ch11.ipynb
-        # Sakila schema
-        - title: Sakila
-          file: docs/chapters/sakila.md
-        # Subject index
-        - title: Index
-          file: docs/chapters/sql-index.ipynb
-    # Appendix
-    - title: Appendix
-      file: docs/appx/appx-about.md        # Dropdown menu
-      children:
-        - file: docs/appx/myst-sandbox.ipynb
-        - file: docs/appx/landingpage.md   # Future amazing landing page
-        - file: docs/appx/readme.md
-        - file: docs/appx/about-summary.md
-        - file: docs/appx/simulative.ipynb
+        - title: Архитектура
+          file: gallery/graphics/architecture.md
+        - title: Люди
+          file: gallery/graphics/people.md
+        - title: Санкт-Петербург
+          file: gallery/graphics/spb.md
+        - title: Пейзаж
+          file: gallery/graphics/landscape.md
+
+    # Особая комната
+    - title: Особый фонд
+      file: gallery/special-fund.md
+
+    # Бронь на будущее: страница о художнике
+    # - title: О художнике
+    #   file: gallery/about.md
+
+    # Живой гайд по созданию сайта
+    - title: О сайте (гайд)
+      file: gallery/site-guide.md

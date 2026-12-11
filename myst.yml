@@ -1,15 +1,14 @@
 # See docs at: https://mystmd.org/guide/frontmatter
 version: 1
 project:
-  id: f6867171-591f-4c2a-8377-e5205a556f66
-  title: SQL Lab в JupyterLab
+  id: 2bfe53ca-9354-412c-8d8c-7144ebf16cf5
+  title: Арт-галерея
   description: >-
-    Интерактивный учебный конспект по SQL и MySQL (база Sakila)
-    на базе книги Алана Болье "Изучаем SQL" в JupyterLab и JupySQL.
-  # authors:
-  #   - name: Alex Smirnov
-  #     url: https://magus1968.github.io/Portfolio/
-  #     github: magus1968
+    Персональная онлайн-галерея картин: акварель и чёрно-белая графика
+  authors:
+    - name: Gala Art
+      url: https://github.com/galka-art
+      github: galka-art
   license: MIT
   numbering:
     table: false
@@ -19,32 +18,38 @@ project:
   plugins:
     - plugins/myst-lightbox.mjs
 
-  github: magus1968/learning-sql
+  github: galka-art/my-art
 
-# Table of Contents вынесен отдельно
 extends:
   - toc.yml
 
 site:
   # template: book-theme
-  # После выпуска myst-theme 2.0.0 зафиксирована стабильная версия 1.4.1
   template: https://github.com/myst-templates/book-theme/archive/23f2df5.zip
   # actions:
-    # - title: Портфолио
-      # url: https://magus1968.github.io/Portfolio/
+    # - title: Planet Jupyter
+      # url: captain-jupyter/my-book
   options:
-    favicon: assets/site_logo.png # favicon.ico
+    favicon: assets/site_logo.png
     logo: assets/site_logo.png
-    logo_text: SQL Lab в JupyterLab
-  # Навигация: ссылки – это веб-путь (URL-маршрут) внутри сгенерированного
-  # сайта /website-metadata, а не физический путь к файлу /path/to/document
+    logo_text: Моя Галерея
   # nav:
-    # - title: About
-    #   url: /about-summary
-    # - title: Быстрый старт
-    #   children:
-    #   - title: Исходные данные
-    #     url: /intro0-source
-    #   - title: Настройка рабочего пространства
-    #     url: /intro1-environment
+  #   - title: Акварель
+  #     children:
+  #       - title: Зал акварели
+  #         url: /watercolor
+  #       - title: Море
+  #         url: /watercolor/sea
+  #   - title: Графика
+  #     children:
+  #       - title: Зал графики
+  #         url: /graphics
+  #       - title: Архитектура
+  #         url: /graphics/architecture
+  #   - title: О сайте
+  #     url: /site-guide
+  # parts:
+  #   primary_sidebar_footer: primary-sidebar-footer.md
+  #   banner: banner.md
+  #   footer: footer.md
   # domains: []
