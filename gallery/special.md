@@ -1,7 +1,7 @@
 ---
 title: Особый фонд
 subtitle: Спасённые из папки
-label: special-fund
+label: special
 thumbnail: null
 site:
   hide_outline: true

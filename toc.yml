@@ -34,7 +34,7 @@ project:
 
     # Особая комната
     - title: Особый фонд
-      file: gallery/special-fund.md
+      file: gallery/special.md
 
     # Бронь на будущее: страница о художнике
     # - title: О художнике
