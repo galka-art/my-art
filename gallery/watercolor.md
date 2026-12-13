@@ -26,7 +26,7 @@ site:
 :::{card} Пейзаж
 :link: ./watercolor/landscape.md
 
-![Пейзаж](watercolor/landscape/ice-of-baikal.jpg)
+![Пейзаж](watercolor/landscape/baikal-ice.jpg)
 
 Состояния природы, свет и смена времён года.
 :::
@@ -40,7 +40,7 @@ site:
 :::{card} Санкт-Петербург
 :link: ./watercolor/spb.md
 
-![Санкт-Петербург](watercolor/spb/priory-palace-in-autumn.jpg)
+![Санкт-Петербург](watercolor/spb/priory-palace-autumn.jpg)
 
 Мосты, набережные, дворы и окрестности северного города.
 :::
@@ -48,7 +48,7 @@ site:
 :::{card} Венеция
 :link: ./watercolor/venice.md
 
-![Венеция](watercolor/venice/venice-grand-channel.jpg)
+![Венеция](watercolor/venice/grand-canal.jpg)
 
 Каналы, лодки, отражения и старые стены у воды.
 :::

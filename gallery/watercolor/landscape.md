@@ -18,19 +18,19 @@ site:
 :::
 
 :::{card} Лёд Байкала
-![Лёд Байкала](landscape/ice-of-baikal.jpg)
+![Лёд Байкала](landscape/baikal-ice.jpg)
 
 Акварель, бумага
 :::
 
 :::{card} Водопад Узуд
-![Водопад Узуд, Марокко](landscape/ouzoud-falls-morocco.jpg)
+![Водопад Узуд](landscape/ouzoud-waterfalls.jpg)
 
 Акварель, бумага
 :::
 
-:::{card} Деревянная лодка в камышах
-![Деревянная лодка в камышах](landscape/wooden-boat-in-reeds.jpg)
+:::{card} Лодка в камышах
+![Лодка в камышах](landscape/boat-in-reeds.jpg)
 
 Акварель, бумага
 :::

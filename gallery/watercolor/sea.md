@@ -18,7 +18,7 @@ site:
 :::
 
 :::{card} Вид на гору
-![Вид на горы в Крыму](sea/mountain-view-in-crimea.jpg)
+![Вид на гору](sea/mountain-view.jpg)
 
 Акварель, бумага
 :::
@@ -36,25 +36,25 @@ site:
 :::
 
 :::{card} Лодка на мелководье
-![Лодка на мелководье](sea/boat-on-the-shallows.jpg)
+![Лодка на мелководье](sea/boat-on-shallows.jpg)
 
 Акварель, бумага
 :::
 
 :::{card} Яхта в утреннем свете
-![Яхта в утреннем свете](sea/yacht-in-the-morning-light.jpg)
+![Яхта в утреннем свете](sea/yacht-at-sunrise.jpg)
 
 Акварель, бумага
 :::
 
 :::{card} В морских брызгах
-![В морских брызгах](sea/in-the-sea-spray.jpg)
+![В морских брызгах](sea/wave-spray.jpg)
 
 Акварель, бумага
 :::
 
 :::{card} Яхта. Монохром
-![Монохромный рассвет](sea/sunrise-monochrome.jpg)
+![Яхта. Монохром](sea/sunrise-monochrome.jpg)
 
 Акварель, бумага
 :::
