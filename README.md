@@ -16,7 +16,7 @@
 **[Зал акварели](https://galka-art.github.io/my-art/watercolor)** ·
 **[Зал графики](https://galka-art.github.io/my-art/graphics)** ·
 [Особый фонд](https://galka-art.github.io/my-art/special) ·
-[Гайд](https://galka-art.github.io/my-art/site-guide)
+**[Гайд](https://galka-art.github.io/my-art/site-guide)**
 
 <br />
 
