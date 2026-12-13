@@ -12,9 +12,9 @@
 [![MyST](https://img.shields.io/badge/MyST-Markdown-1F75FE?logo=markdown&logoColor=white)](https://mystmd.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-[Главная](https://galka-art.github.io/my-art/) ·
-[Зал акварели](https://galka-art.github.io/my-art/watercolor) ·
-[Зал графики](https://galka-art.github.io/my-art/graphics) ·
+**[Главная](https://galka-art.github.io/my-art/)** ·
+**[Зал акварели](https://galka-art.github.io/my-art/watercolor)** ·
+**[Зал графики](https://galka-art.github.io/my-art/graphics)** ·
 [Особый фонд](https://galka-art.github.io/my-art/special) ·
 [Гайд](https://galka-art.github.io/my-art/site-guide)
 
