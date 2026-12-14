@@ -12,6 +12,7 @@ project:
   license: MIT
   numbering:
     table: false
+    code: false
   references:
     myst-guide: https://mystmd.org/guide
     jb: https://jupyterbook.org/stable
