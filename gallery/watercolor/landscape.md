@@ -29,14 +29,26 @@ site:
 Акварель, бумага
 :::
 
-:::{card} Лодка в камышах
-![Лодка в камышах](landscape/boat-in-reeds.jpg)
+:::{card} Горный ручей
+![Горный ручей](landscape/mountain-stream.jpg)
 
 Акварель, бумага
 :::
 
-:::{card} Горный ручей
-![Горный ручей](landscape/mountain-stream.jpg)
+:::{card} Лесной водопад
+![Лесной водопад](landscape/forest-waterfall.webp)
+
+Акварель, бумага
+:::
+
+:::{card} Туманный лес
+![Туманный лес](landscape/misty-forest.webp)
+
+Акварель, бумага
+:::
+
+:::{card} Лодка в камышах
+![Лодка в камышах](landscape/boat-in-reeds.jpg)
 
 Акварель, бумага
 :::
