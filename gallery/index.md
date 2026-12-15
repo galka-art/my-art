@@ -17,7 +17,7 @@ site:
 
 {button}`Открыть зал акварели <./watercolor.md>` {button}`Открыть зал графики <./graphics.md>`
 
-![Работа с главной страницы галереи](landing/landing.jpg)
+![Работа с главной страницы галереи](landing/landing.webp)
 
 +++
 
