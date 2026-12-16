@@ -12,25 +12,25 @@ site:
 ::::{grid} 1 1 2 3
 
 :::{card} Девушка в шляпе
-![Девушка в шляпе](people/lady-in-hat.jpg)
+![Девушка в шляпе](people/lady-in-hat.webp)
 
 Графика, бумага
 :::
 
 :::{card} Девушка с чашкой кофе
-![Девушка с чашкой кофе](people/girl-with-coffee.jpg)
+![Девушка с чашкой кофе](people/girl-with-coffee.webp)
 
 Графика, бумага
 :::
 
 :::{card} Девушка с собакой
-![Девушка с собакой](people/girl-with-dog.jpg)
+![Девушка с собакой](people/girl-with-dog.webp)
 
 Графика, бумага
 :::
 
 :::{card} Скрипачка
-![Скрипачка](people/violinist.jpg)
+![Скрипачка](people/violinist.webp)
 
 Графика, бумага
 :::

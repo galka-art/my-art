@@ -18,7 +18,7 @@ site:
 :::{card} Архитектура
 :link: ./graphics/architecture.md
 
-![Архитектура](graphics/architecture/southern-town.jpg)
+![Архитектура](graphics/architecture/southern-town.webp)
 
 Геометрия зданий, детали фасадов и светотень.
 :::
@@ -26,7 +26,7 @@ site:
 :::{card} Санкт-Петербург
 :link: ./graphics/spb.md
 
-![Санкт-Петербург](graphics/spb/griboedov-canal.jpg)
+![Санкт-Петербург](graphics/spb/griboedov-canal.webp)
 
 Графический силуэт города, дворы и мосты.
 :::
@@ -34,7 +34,7 @@ site:
 :::{card} Люди
 :link: ./graphics/people.md
 
-![Люди](graphics/people/violinist.jpg)
+![Люди](graphics/people/violinist.webp)
 
 Портреты, наброски и живые характеры в линии.
 :::
@@ -42,7 +42,7 @@ site:
 :::{card} Пейзаж
 :link: ./graphics/landscape.md
 
-![Пейзаж](graphics/landscape/quiet-backwater.jpg)
+![Пейзаж](graphics/landscape/quiet-backwater.webp)
 
 Природа в тоне, фактуре и штрихе.
 :::

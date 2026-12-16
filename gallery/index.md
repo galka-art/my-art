@@ -43,7 +43,7 @@ site:
 :::{card} Зал графики
 :link: ./graphics.md
 
-![Зал графики](graphics/spb/griboedov-canal.jpg)
+![Зал графики](graphics/spb/griboedov-canal.webp)
 
 Чёрно-белый рисунок: линия, штрих, контраст света и тени.
 

@@ -12,13 +12,13 @@ site:
 ::::{grid} 1 1 2 3
 
 :::{card} Тихая заводь
-![Тихая заводь](landscape/quiet-backwater.jpg)
+![Тихая заводь](landscape/quiet-backwater.webp)
 
 Графика, бумага
 :::
 
 :::{card} Деревянный дом
-![Деревянный дом](landscape/wooden-house.jpg)
+![Деревянный дом](landscape/wooden-house.webp)
 
 Графика, бумага
 :::

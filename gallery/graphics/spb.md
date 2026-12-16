@@ -12,19 +12,19 @@ site:
 ::::{grid} 1 1 2 3
 
 :::{card} В Питерском дворе
-![В Питерском дворе](spb/st-petersburg-courtyard.jpg)
+![В Питерском дворе](spb/st-petersburg-courtyard.webp)
 
 Графика, бумага
 :::
 
 :::{card} Набережная канала Грибоедова
-![Набережная канала Грибоедова](spb/griboedov-canal.jpg)
+![Набережная канала Грибоедова](spb/griboedov-canal.webp)
 
 Графика, бумага
 :::
 
 :::{card} Стрелка Васильевского острова
-![Стрелка Васильевского острова](spb/vasilyevsky-island-spit.jpg)
+![Стрелка Васильевского острова](spb/vasilyevsky-island-spit.webp)
 
 Графика, бумага
 :::
