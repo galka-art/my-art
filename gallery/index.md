@@ -33,7 +33,7 @@ site:
 :::{card} Зал акварели
 :link: ./watercolor.md
 
-![Зал акварели](watercolor/venice/grand-canal.jpg)
+![Зал акварели](watercolor/venice/grand-canal.webp)
 
 Лёгкость цвета, воздух и отражения на воде.
 
