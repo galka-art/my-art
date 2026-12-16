@@ -48,7 +48,7 @@ site:
 :::{card} Венеция
 :link: ./watercolor/venice.md
 
-![Венеция](watercolor/venice/grand-canal.jpg)
+![Венеция](watercolor/venice/grand-canal.webp)
 
 Каналы, лодки, отражения и старые стены у воды.
 :::

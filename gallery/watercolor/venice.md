@@ -12,13 +12,13 @@ site:
 ::::{grid} 1 1 2 3
 
 :::{card} Гранд-канал
-![Гранд-канал](venice/grand-canal.jpg)
+![Гранд-канал](venice/grand-canal.webp)
 
 Акварель, бумага
 :::
 
 :::{card} Два арлекина
-![Два арлекина](venice/harlequin-duo.jpg)
+![Два арлекина](venice/harlequin-duo.webp)
 
 Акварель, бумага
 :::
