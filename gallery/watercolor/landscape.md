@@ -12,25 +12,25 @@ site:
 ::::{grid} 1 1 2 3
 
 :::{card} Антарктида
-![Антарктида](landscape/antarctic.jpg)
+![Антарктида](landscape/antarctic.webp)
 
 Акварель, бумага
 :::
 
 :::{card} Лёд Байкала
-![Лёд Байкала](landscape/baikal-ice.jpg)
+![Лёд Байкала](landscape/baikal-ice.webp)
 
 Акварель, бумага
 :::
 
 :::{card} Водопад Узуд
-![Водопад Узуд](landscape/ouzoud-waterfalls.jpg)
+![Водопад Узуд](landscape/ouzoud-waterfalls.webp)
 
 Акварель, бумага
 :::
 
 :::{card} Горный ручей
-![Горный ручей](landscape/mountain-stream.jpg)
+![Горный ручей](landscape/mountain-stream.webp)
 
 Акварель, бумага
 :::
@@ -48,7 +48,7 @@ site:
 :::
 
 :::{card} Лодка в камышах
-![Лодка в камышах](landscape/boat-in-reeds.jpg)
+![Лодка в камышах](landscape/boat-in-reeds.webp)
 
 Акварель, бумага
 :::

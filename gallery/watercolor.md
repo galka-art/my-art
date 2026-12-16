@@ -26,7 +26,7 @@ site:
 :::{card} Пейзаж
 :link: ./watercolor/landscape.md
 
-![Пейзаж](watercolor/landscape/baikal-ice.jpg)
+![Пейзаж](watercolor/landscape/baikal-ice.webp)
 
 Состояния природы, свет и смена времён года.
 :::
