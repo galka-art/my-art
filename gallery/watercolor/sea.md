@@ -12,49 +12,49 @@ site:
 ::::{grid} 1 1 2 3
 
 :::{card} Большой камень
-![Большой камень](sea/big-stone.jpg)
+![Большой камень](sea/big-stone.webp)
 
 Акварель, бумага
 :::
 
 :::{card} Вид на гору
-![Вид на гору](sea/mountain-view.jpg)
+![Вид на гору](sea/mountain-view.webp)
 
 Акварель, бумага
 :::
 
 :::{card} Закат в парусах
-![Закат в парусах](sea/sunset-in-sails.jpg)
+![Закат в парусах](sea/sunset-in-sails.webp)
 
 Акварель, бумага
 :::
 
 :::{card} Лодка в розовых волнах
-![Лодка в розовых волнах](sea/boat-in-pink-waves.jpg)
+![Лодка в розовых волнах](sea/boat-in-pink-waves.webp)
 
 Акварель, бумага
 :::
 
 :::{card} Лодка на мелководье
-![Лодка на мелководье](sea/boat-on-shallows.jpg)
+![Лодка на мелководье](sea/boat-on-shallows.webp)
 
 Акварель, бумага
 :::
 
 :::{card} Яхта в утреннем свете
-![Яхта в утреннем свете](sea/yacht-at-sunrise.jpg)
+![Яхта в утреннем свете](sea/yacht-at-sunrise.webp)
 
 Акварель, бумага
 :::
 
 :::{card} В морских брызгах
-![В морских брызгах](sea/wave-spray.jpg)
+![В морских брызгах](sea/wave-spray.webp)
 
 Акварель, бумага
 :::
 
 :::{card} Яхта. Монохром
-![Яхта. Монохром](sea/sunrise-monochrome.jpg)
+![Яхта. Монохром](sea/sunrise-monochrome.webp)
 
 Акварель, бумага
 :::

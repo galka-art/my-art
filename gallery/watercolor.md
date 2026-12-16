@@ -18,7 +18,7 @@ site:
 :::{card} Море
 :link: ./watercolor/sea.md
 
-![Море](watercolor/sea/sunset-in-sails.jpg)
+![Море](watercolor/sea/sunset-in-sails.webp)
 
 Морские этюды, волна, небо и береговая линия.
 :::
