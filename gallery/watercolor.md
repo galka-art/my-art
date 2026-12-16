@@ -40,7 +40,7 @@ site:
 :::{card} Санкт-Петербург
 :link: ./watercolor/spb.md
 
-![Санкт-Петербург](watercolor/spb/priory-palace-autumn.jpg)
+![Санкт-Петербург](watercolor/spb/priory-palace-autumn.webp)
 
 Мосты, набережные, дворы и окрестности северного города.
 :::

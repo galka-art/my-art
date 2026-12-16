@@ -12,7 +12,7 @@ site:
 ::::{grid} 1 1 2 3
 
 :::{card} Приоратский дворец осенью
-![Приоратский дворец осенью](spb/priory-palace-autumn.jpg)
+![Приоратский дворец осенью](spb/priory-palace-autumn.webp)
 
 Акварель, бумага
 :::
