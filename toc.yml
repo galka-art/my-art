@@ -12,8 +12,8 @@ project:
           file: gallery/watercolor/sea.md
         - title: Пейзаж
           file: gallery/watercolor/landscape.md
-        - title: Архитектура
-          file: gallery/watercolor/architecture.md
+        # - title: Архитектура
+        #   file: gallery/watercolor/architecture.md
         - title: Санкт-Петербург
           file: gallery/watercolor/spb.md
         - title: Венеция
