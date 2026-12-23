@@ -62,6 +62,8 @@ site:
 % 
 % ::::
 
+{button}`Новости галереи <./news.md>`
+
 +++
 
 +++ {"kind": "justified"}
