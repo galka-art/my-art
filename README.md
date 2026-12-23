@@ -13,10 +13,10 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **[Главная](https://galka-art.github.io/my-art/)** ·
-**[Зал акварели](https://galka-art.github.io/my-art/watercolor)** ·
-**[Зал графики](https://galka-art.github.io/my-art/graphics)** ·
-[Особый фонд](https://galka-art.github.io/my-art/special) ·
-**[Гайд](https://galka-art.github.io/my-art/site-guide)**
+**[Зал акварели](https://galka-art.github.io/my-art/watercolor/)** ·
+**[Зал графики](https://galka-art.github.io/my-art/graphics/)** ·
+**[Новости галереи](https://galka-art.github.io/my-art/news/)** ·
+**[Гайд](https://galka-art.github.io/my-art/site-guide/)**
 
 <br />
 
@@ -28,10 +28,10 @@
 
 ## Разделы галереи
 
-- **[Зал акварели](https://galka-art.github.io/my-art/watercolor)** – морские этюды, пейзажи, архитектура, Санкт-Петербург, Венеция.
-- **[Зал графики](https://galka-art.github.io/my-art/graphics)** – чёрно-белый рисунок: архитектура, люди, Санкт-Петербург, пейзажи.
-- **[Особый фонд](https://galka-art.github.io/my-art/special)** – работы, сохранённые для домашней стены.
-- **[Как устроен этот сайт](https://galka-art.github.io/my-art/site-guide)** – пошаговые заметки о создании галереи на базе шаблона [SQL Lab в JupyterLab](https://magus1968.github.io/learning-sql/).
+- **[Зал акварели](https://galka-art.github.io/my-art/watercolor/)** – морские этюды, пейзажи, архитектура, Санкт-Петербург, Венеция.
+- **[Зал графики](https://galka-art.github.io/my-art/graphics/)** – чёрно-белый рисунок: архитектура, люди, Санкт-Петербург, пейзажи.
+- **[Новости галереи](https://galka-art.github.io/my-art/news/)** – история пополнения коллекции, открытия новых залов и обновления сайта.
+- **[Как устроен этот сайт](https://galka-art.github.io/my-art/site-guide/)** – пошаговые заметки о создании галереи на базе шаблона [SQL Lab в JupyterLab](https://magus1968.github.io/learning-sql/).
 
 Сайт автоматически публикуется на две площадки:
 - Основной адрес (GitHub Pages): `https://galka-art.github.io/my-art/`
