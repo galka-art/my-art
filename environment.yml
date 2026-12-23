@@ -1,4 +1,4 @@
-name: ds-book
+name: art-book
 channels:
   - conda-forge
   - defaults
