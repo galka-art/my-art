@@ -32,6 +32,10 @@ project:
         - title: Пейзаж
           file: gallery/graphics/landscape.md
 
+    # Новости и новинки
+    - title: Новости и новинки
+      file: gallery/news.md
+
     # Особая комната
     - title: Особый фонд
       file: gallery/special.md
