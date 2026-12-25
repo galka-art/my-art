@@ -10,7 +10,7 @@ project:
     - name: Galka Art
       url: https://galka-art.github.io/my-art/
       github: galka-art
-  thumbnail: assets/gallery-preview-social.jpg
+  thumbnail: https://raw.githubusercontent.com/galka-art/my-art/refs/heads/main/assets/gallery-preview-social.jpg
   license: MIT
   numbering:
     table: false
