@@ -35,6 +35,7 @@ site:
     favicon: assets/site_logo.png
     logo: assets/site_logo.png
     logo_text: Моя Галерея
+    analytics_google: G-HYD5X9J4JN
   # nav:
   #   - title: Акварель
   #     children:
