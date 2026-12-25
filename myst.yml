@@ -2,13 +2,15 @@
 version: 1
 project:
   id: 2bfe53ca-9354-412c-8d8c-7144ebf16cf5
-  title: Арт-галерея
+  title: Арт-галерея · Акварель и графика · Галка Арт
   description: >-
-    Персональная онлайн-галерея картин: акварель и чёрно-белая графика
+    Авторская онлайн-галерея художника Galka Art (Галка Арт): акварель и 
+    чёрно-белая графика. Морские этюды, пейзажи, виды Санкт-Петербурга и Венеции.
   authors:
-    - name: Gala Art
-      url: https://github.com/galka-art/my-art
+    - name: Galka Art
+      url: https://galka-art.github.io/my-art/
       github: galka-art
+  thumbnail: assets/gallery-preview.png
   license: MIT
   numbering:
     table: false
@@ -20,7 +22,7 @@ project:
     - plugins/myst-lightbox.mjs
     - plugins/myst-iconify.mjs
 
-  github: galka-art/my-art
+  github: galka-art/my-art   # https://github.com/galka-art/my-art
 
 extends:
   - toc.yml
@@ -28,6 +30,7 @@ extends:
 site:
   # template: book-theme
   template: https://github.com/myst-templates/book-theme/archive/23f2df5.zip
+  title: Арт-галерея · Акварель и графика · Galka Art
   # actions:
     # - title: Planet Jupyter
       # url: captain-jupyter/my-book
