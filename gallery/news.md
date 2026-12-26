@@ -1,6 +1,7 @@
 ---
 title: Новости галереи
 label: news
+description: Новости и хроника онлайн-галереи Galka Art — пополнение коллекции акварели и графики, открытие залов и обновления сайта.
 thumbnail: null
 ---
 
@@ -12,32 +13,53 @@ thumbnail: null
 ---
 
 
+(news-2026-12-26)=
+## Оптимизация галереи для поиска
+{icon}`fa6-solid:calendar-days` 26.12.2026
+
+- Для страниц, залов и картин добавлены подробные описания, чтобы работы легче находились в поиске и аккуратно отображались при отправке ссылок.
+
+---
+
+
+(news-2026-12-25)=
+## Подключение Google Analytics
+{icon}`fa6-solid:calendar-days` 25.12.2026 [![Google Analytics](https://img.shields.io/badge/Google%20Analytics-active-E37400?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMTUiIHk9IjMiIHdpZHRoPSI0IiBoZWlnaHQ9IjE4IiByeD0iMiIgZmlsbD0iI0YzNzYwMCIvPjxyZWN0IHg9IjEwIiB5PSI5IiB3aWR0aD0iNCIgaGVpZ2h0PSIxMiIgcng9IjIiIGZpbGw9IiNGOUFCMDAiLz48Y2lyY2xlIGN4PSI3IiBjeT0iMTkiIHI9IjIiIGZpbGw9IiNGOUFCMDAiLz48L3N2Zz4=)](https://developers.google.com/analytics)
+
+
+- К галерее подключена веб-аналитика **Google Analytics**, чтобы понимать, какие залы и работы вызывают наибольший интерес у зрителей.
+
+---
+
+
+(news-2026-12-24)=
+## Настройка поисковой индексации
+{icon}`fa6-solid:calendar-days` 24.12.2026 [![Google Search Console](https://img.shields.io/badge/Google%20Search%20Console-verified-4285F4?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMTQiIHk9IjMiIHdpZHRoPSI1IiBoZWlnaHQ9IjE4IiByeD0iMi41IiBmaWxsPSIjNDI4NUY0Ii8+PHJlY3QgeD0iOC41IiB5PSI4IiB3aWR0aD0iNSIgaGVpZ2h0PSIxMyIgcng9IjIuNSIgZmlsbD0iIzM0QTg1MyIvPjxjaXJjbGUgY3g9IjYuNSIgY3k9IjE2LjUiIHI9IjMuNSIgZmlsbD0iI0ZCQkMwNSIvPjxwYXRoIGQ9Ik00IDE5bC0yIDIiIHN0cm9rZT0iI0ZCQkMwNSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=)](https://search.google.com/search-console)
+[![Яндекс.Вебмастер](https://img.shields.io/badge/Яндекс.Вебмастер-verified-FC3F1D?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTIiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMTMuNiA1aC0yLjNjLTIuNCAwLTMuNyAxLjItMy43IDMuMSAwIDEuNS43IDIuNCAyIDMuMkw3LjQgMTloMi4ybDIuNC03LjJoMS4xdjcuMmgyVjVoLS41em0tLjUgNS4yaC0xLjFjLTEuMSAwLTEuOC0uNi0xLjgtMS43IDAtMS4xLjctMS43IDEuOC0xLjdoMS4xdjMuNHoiIGZpbGw9IiNGQzNGMUQiLz48L3N2Zz4=)](https://webmaster.yandex.ru/)
+
+- Сайт галереи зарегистрирован в **Google Search Console** и **Яндекс.Вебмастере**, чтобы страницы галереи индексировались и отображались в результатах поиска.
+
+---
+
+
 (news-2026-12-23)=
-## Открытие раздела новостей и хроники галереи
+## Открытие раздела новостей
 {icon}`fa6-solid:calendar-days` 23.12.2026
 
 - В галерее появился новостной раздел. Здесь можно следить за пополнением коллекции, появлением новых комнат и обновлениями сайта.
 
 ---
 
-(news-2026-12-22)=
-## Обновление зала Акварель
-{icon}`fa6-solid:calendar-days` 22.12.2026
-
-* Из зала [Акварель](#watercolor) убрана пустая комната **Архитектура**.
-
----
-
 
 (news-2026-12-16-two-yachts)=
 ## Новая акварель **Две яхты**
-{icon}`fa6-solid:calendar-days` 16.12.2026 
+{icon}`fa6-solid:calendar-days` 16.12.2026 [![Новая работа](https://img.shields.io/badge/Акварель-Новая_работа-b45309?logo=krita&logoColor=white)](watercolor/sea.md)
 
 ::::{grid} 1 1 12 12
 
 :::{grid-item}
 :columns: 3
-![Две яхты](watercolor/sea/two-yachts.webp)
+![Две парусные яхты на морской глади, акварель на бумаге](watercolor/sea/two-yachts.webp)
 :::
 
 :::{grid-item}
@@ -57,6 +79,7 @@ thumbnail: null
 
 ---
 
+
 (news-2026-12-16-webp)=
 ## Перевод всей коллекции в формат WebP
 {icon}`fa6-solid:calendar-days` 16.12.2026
@@ -66,6 +89,7 @@ thumbnail: null
 Страницы теперь открываются значительно быстрее, а тонкие карандашные штрихи и акварельные переходы сохранили максимальную чёткость.
 
 ---
+
 
 (news-2026-12-15-new-works)=
 ## Пополнение коллекции
@@ -79,6 +103,7 @@ thumbnail: null
 - Раздел **Особый фонд**: открыта экспозиция из четырёх работ (*«Почти тишина»*, *«Пасмурный день»*, *«Маяк в шторм»*, *«Вместе»*). [Открыть раздел →](special.md)
 
 ---
+
 
 (news-2026-12-13)=
 ## Открытие зала графики
@@ -95,6 +120,7 @@ thumbnail: null
 [Перейти в зал графики →](graphics.md)
 
 ---
+
 
 (news-2026-12-12)=
 ## Первая экспозиция: открытие зала **Акварель**
