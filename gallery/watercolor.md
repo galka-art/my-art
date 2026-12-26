@@ -1,7 +1,8 @@
 ---
 title: Зал акварели
 label: watercolor
-thumbnail: null
+description: Авторская коллекция акварельных работ — морские этюды, пейзажи, архитектура Санкт-Петербурга и каналы Венеции.
+thumbnail: ../assets/gallery-preview-social.png
 site:
   hide_outline: true
 ---
