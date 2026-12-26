@@ -1,7 +1,8 @@
 ---
 title: Зал графики
 label: graphics
-thumbnail: null
+description: Авторская коллекция чёрно-белой графики на бумаге — архитектурные зарисовки, виды Санкт-Петербурга, портреты людей и пейзажи.
+thumbnail: ../assets/gallery-preview-social.png
 site:
   hide_outline: true
 ---
