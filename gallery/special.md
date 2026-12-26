@@ -3,7 +3,7 @@ title: Особый фонд
 subtitle: Спасённые работы
 label: special
 description: Спасённые работы из домашнего архива галереи — акварель и чёрно-белая графика на бумаге, сохранённые благодаря близкому человеку.
-thumbnail: ../assets/gallery-preview-social.png
+thumbnail: null
 site:
   hide_outline: true
 ---

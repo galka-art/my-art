@@ -2,7 +2,7 @@
 title: О художнике
 label: about
 # description: Об авторе онлайн-галереи Galka Art — творческий путь в акварели и чёрно-белой графике, любимые сюжеты и контакты.
-thumbnail: ../assets/gallery-preview-social.png
+thumbnail: null
 site:
   hide_outline: true
 ---
