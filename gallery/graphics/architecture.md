@@ -12,13 +12,13 @@ site:
 ::::{grid} 1 1 2 3
 
 :::{card} Вид на низину
-![Вид на низину](architecture/lowland-view.webp)
+![Панорамный вид на низину и постройки, чёрно-белая графика на бумаге](architecture/lowland-view.webp)
 
 Графика, бумага
 :::
 
 :::{card} Южный городок
-![Южный городок](architecture/southern-town.webp)
+![Улочка и дома южного городка, архитектурная чёрно-белая графика на бумаге](architecture/southern-town.webp)
 
 Графика, бумага
 :::
