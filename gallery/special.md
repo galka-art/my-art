@@ -2,7 +2,8 @@
 title: Особый фонд
 subtitle: Спасённые работы
 label: special
-thumbnail: null
+description: Спасённые работы из домашнего архива галереи — акварель и чёрно-белая графика на бумаге, сохранённые благодаря близкому человеку.
+thumbnail: ../assets/gallery-preview-social.png
 site:
   hide_outline: true
 ---
@@ -19,37 +20,37 @@ site:
 ::::{grid} 1 1 2 3
 
 :::{card} Маяк в шторм
-![Маяк в шторм](special/stormy-lighthouse.webp)
+![Маяк на скале во время морского шторма, акварель на бумаге](special/stormy-lighthouse.webp)
 
 Акварель, бумага
 :::
 
 :::{card} Почти тишина
-![Почти тишина](special/almost-silence.webp)
+![Тихий пейзаж у воды в мягком свете, акварель на бумаге](special/almost-silence.webp)
 
 Акварель, бумага
 :::
 
 :::{card} Пасмурный день
-![Пасмурный день](special/cloudy-day.webp)
+![Пейзаж в пасмурную погоду и спокойное небо, акварель на бумаге](special/cloudy-day.webp)
 
 Акварель, бумага
 :::
 
 :::{card} Вместе
-![Вместе](special/together.webp)
+![Портретный набросок двух влюблённых, рисунок в чёрно-белой графике на бумаге](special/together.webp)
 
 Графика, бумага
 :::
 
 :::{card} Сваи на закате
-![Сваи на закате](special/pilings-at-sunset.webp)
+![Деревянные сваи в воде на фоне заката, акварель на бумаге](special/pilings-at-sunset.webp)
 
 Акварель, бумага
 :::
 
 :::{card} Лесной ручей
-![Лесной ручей](special/forest-stream.webp)
+![Ручей среди деревьев в лесу, этюд акварелью на бумаге](special/forest-stream.webp)
 
 Акварель, бумага
 :::
