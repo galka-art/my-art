@@ -1,7 +1,7 @@
 ---
 title: Главная
 label: index
-thumbnail: null
+# thumbnail: null
 site:
   hide_outline: true
   hide_toc: true
@@ -17,7 +17,7 @@ site:
 
 {button}`Открыть зал акварели <./watercolor.md>` {button}`Открыть зал графики <./graphics.md>`
 
-![Работа с главной страницы галереи](landing/landing.webp)
+![Приоратский дворец в Гатчине золотой осенью, акварель на бумаге](landing/landing.webp)
 
 +++
 
@@ -33,7 +33,7 @@ site:
 :::{card} Зал акварели
 :link: ./watercolor.md
 
-![Зал акварели](watercolor/venice/grand-canal.webp)
+![Гранд-канал в Венеции, акварель на бумаге](watercolor/venice/grand-canal.webp)
 
 Лёгкость цвета, воздух и отражения на воде.
 
@@ -43,7 +43,7 @@ site:
 :::{card} Зал графики
 :link: ./graphics.md
 
-![Зал графики](graphics/spb/griboedov-canal.webp)
+![Набережная канала Грибоедова в Санкт-Петербурге, чёрно-белая графика](graphics/spb/griboedov-canal.webp)
 
 Чёрно-белый рисунок: линия, штрих, контраст света и тени.
 
