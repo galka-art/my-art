@@ -2,7 +2,8 @@
 title: Как устроен этот сайт
 subtitle: Живой гайд по созданию арт-галереи на Jupyter Book 2 и MyST
 label: site-guide
-thumbnail: null
+description: Пошаговый гайд по созданию онлайн-галереи на Jupyter Book 2 и MyST — структура залов, лайтбокс, оптимизация WebP и два хостинга.
+thumbnail: ../assets/gallery-preview-social.png
 site:
   outline_maxdepth: 1
 ---
