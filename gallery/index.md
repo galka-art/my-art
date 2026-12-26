@@ -1,7 +1,7 @@
 ---
 title: Главная
 label: index
-# thumbnail: null
+thumbnail: ../assets/gallery-preview-social.png
 site:
   hide_outline: true
   hide_toc: true
