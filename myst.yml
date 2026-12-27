@@ -3,6 +3,8 @@ version: 1
 project:
   id: 2bfe53ca-9354-412c-8d8c-7144ebf16cf5
   title: Арт-галерея
+  subject: Онлайн-галерея
+  venue: Акварель и графика
   description: >-
     Авторская онлайн-галерея художника Galka Art (Галка Арт): 
     акварель и чёрно-белая графика.
@@ -10,6 +12,8 @@ project:
     - name: Galka Art
       url: https://galka-art.github.io/my-art/
       github: galka-art
+      email: sgala178@gmail.com
+      corresponding: true
   thumbnail: assets/gallery-preview-social.png
   license: MIT
   numbering:
