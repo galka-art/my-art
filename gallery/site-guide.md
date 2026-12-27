@@ -4,6 +4,17 @@ subtitle: Живой гайд по созданию арт-галереи на J
 label: site-guide
 description: Пошаговый гайд по созданию онлайн-галереи на Jupyter Book 2 и MyST — структура залов, лайтбокс, оптимизация WebP и два хостинга.
 thumbnail: null
+subject: Технический гайд
+venue: GitHub & GitVerse Pages
+authors:
+  - name: Galka Art
+    url: https://galka-art.github.io/my-art/
+    github: galka-art
+    email: sgala178@gmail.com
+    corresponding: true
+  - name: Alex Smile
+    url: https://magus1968.github.io/learning-sql/
+    github: magus1968
 site:
   outline_maxdepth: 1
 ---
@@ -63,7 +74,7 @@ site:
 
 ::::{dropdown} Технические детали: сброс Git, SSH-алиас и генерация UUID
 
-Удаление старой истории и локальная привязка профиля внутри папки проекта (вместо `your_email@example.com` укажите почту аккаунта GitHub):
+Удаление старой истории и локальная привязка профиля внутри папки проекта (вместо `your_email@example.com` указать почту аккаунта GitHub):
 
 :::{code} bash
 rm -rf .git
@@ -100,7 +111,7 @@ python -c "import uuid; print(uuid.uuid4())"
 Чтобы сайт ощущался именно как выставка, папку `docs/` переименовали в `gallery/` и выстроили в три уровня:
 
 1. **Фойе (`index.md`)** – приветственный блок с кнопками входа, обложки залов и ссылка на этот гайд.
-2. **Залы (`watercolor.md`, `graphics.md`, `special.md`)** – проходы к тематическим комнатам и «Особый фонд» (он пришёл на смену прежнему черновику `special-fund`).
+2. **Залы (`watercolor.md`, `graphics.md`, `special.md`)** – проходы к тематическим комнатам и «Особый фонд».
 3. **Комнаты** – отдельные тематические страницы внутри подпапок `watercolor/` и `graphics/`.
 
 (about-draft)=
@@ -219,7 +230,7 @@ python -c "import uuid; print(uuid.uuid4())"
 [^webpshop]: Для Photoshop 2017 лучше использовать [релиз v0.3.3](https://github.com/webmproject/WebPShop/releases/tag/v0.3.3) (`libwebp 1.2.0`), так как следующие версии `0.4.x` собирались под Photoshop 2021–2022 (SDK 2021/2022).
 
 :::{note} Оптимальный вес и порог `mystmd`
-Начиная с `1.5 МБ` (в тесте предупреждение сработало на `1.54 МБ`), сборщик `mystmd` помечает файл `.jpg` как слишком тяжёлый. Поэтому на старте ориентиром был вес **до `1 МБ`**, а при сохранении новых работ в `.webp` (`Quality: 75`) файлы укладываются в `400–900 КБ` даже без уменьшения разрешения.
+Начиная с `1.5 МБ` (в тесте предупреждение сработало на `1.54 МБ`), сборщик `mystmd` помечает файл `.jpg` как слишком тяжёлый. Поэтому на старте ориентиром был вес **до `1 МБ`**, а при сохранении новых работ в `.webp` (`Quality: 75`) файлы укладываются в `300–600 КБ` даже без уменьшения разрешения.
 :::
 ::::
 
@@ -233,7 +244,8 @@ python -c "import uuid; print(uuid.uuid4())"
 git mv \
   gallery/watercolor/images/old-name.jpg \
   gallery/watercolor/images/new-name.jpg
-git commit -m "refactor(watercolor): rename painting image before optimization"
+git commit -m \
+  "refactor(watercolor): rename painting image before optimization"
 :::
 
 ::::
@@ -300,9 +312,9 @@ git push verse
 (guide-showcase)=
 ## 5. Витрина, соавторство и регламент сборки
 
-Когда комнаты наполнились первыми сериями работ, привели в порядок сам репозиторий: оформили корневой `README.md` с пятью бейджами статусов, строкой быстрых ссылок на оба сайта и широким баннером `assets/gallery-preview.png`.
+Когда комнаты наполнились первыми сериями работ, привели в порядок сам репозиторий: оформили корневой `README.md` с пятью бейджами статусов, строкой быстрых ссылок на оба сайта и баннером `assets/gallery-preview.png`.
 
-::::{dropdown} Текущая витрина (`README.md`)
+::::{dropdown} Витрина `README.md`
 :label: readme-preview
 :class: text-sm
 :open: true
@@ -327,10 +339,10 @@ git push verse
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/galka-art/my-art/blob/main/LICENSE)
 
 **[Главная](https://galka-art.github.io/my-art/)** ·
-**[Зал акварели](https://galka-art.github.io/my-art/watercolor)** ·
-**[Зал графики](https://galka-art.github.io/my-art/graphics)** ·
-[Особый фонд](https://galka-art.github.io/my-art/special) ·
-[Гайд](https://galka-art.github.io/my-art/site-guide)
+**[Зал акварели](https://galka-art.github.io/my-art/watercolor/)** ·
+**[Зал графики](https://galka-art.github.io/my-art/graphics/)** ·
+**[Новости галереи](https://galka-art.github.io/my-art/news/)** ·
+**[Гайд](https://galka-art.github.io/my-art/site-guide/)**
 
 :::
 
@@ -342,12 +354,12 @@ git push verse
 ---
 
 (readme-sections)=
-### Разделы галереи
+## Разделы галереи
 
-- **[Зал акварели](https://galka-art.github.io/my-art/watercolor)** – морские этюды, пейзажи, архитектура, Санкт-Петербург, Венеция.
-- **[Зал графики](https://galka-art.github.io/my-art/graphics)** – чёрно-белый рисунок: архитектура, люди, Санкт-Петербург, пейзажи.
-- **[Особый фонд](https://galka-art.github.io/my-art/special)** – работы, сохранённые для домашней стены.
-- **[Как устроен этот сайт](https://galka-art.github.io/my-art/site-guide)** – пошаговые заметки о создании галереи на базе шаблона [SQL Lab в JupyterLab](https://magus1968.github.io/learning-sql/).
+- **[Зал акварели](https://galka-art.github.io/my-art/watercolor/)** – морские этюды, пейзажи, архитектура, Санкт-Петербург, Венеция.
+- **[Зал графики](https://galka-art.github.io/my-art/graphics/)** – чёрно-белый рисунок: архитектура, люди, Санкт-Петербург, пейзажи.
+- **[Новости галереи](https://galka-art.github.io/my-art/news/)** – история пополнения коллекции, открытия новых залов и обновления сайта.
+- **[Как устроен этот сайт](https://galka-art.github.io/my-art/site-guide/)** – пошаговые заметки о создании галереи на базе шаблона [SQL Lab в JupyterLab](https://magus1968.github.io/learning-sql/).
 
 Сайт автоматически публикуется на две площадки:
 - Основной адрес (GitHub Pages): `https://galka-art.github.io/my-art/`
@@ -403,7 +415,7 @@ jupyter book start
 :::{code} bash
 git commit \
   -m "docs(readme): add badges and banner" \
-  -m "Co-authored-by: Alexey Smile <196235120+magus1968@users.noreply.github.com>"
+  -m "Co-authored-by: Alex Smile <196235120+magus1968@users.noreply.github.com>"
 :::
 
 Безопасный цикл локальной сборки и предпросмотра:
@@ -430,4 +442,4 @@ jupyter book start
 - [ ] Написать текст и открыть [страницу «О художнике»](#about-draft) (`gallery/about.md`), раскомментировав её в `toc.yml`.
 - [ ] При желании уточнить под картинами *«музейные»* подписи: материал, бумагу, размер и год создания.
 - [ ] Определиться с верхним меню `site.nav` (с учётом плоских адресов `/sea`, `/architecture-1`, `/spb-1`, `/landscape-1`) и режимом боковой панели `toc`, а также продумать фрагменты `site.parts` (`banner`, `footer`, `primary_sidebar_footer`).
-- [ ] Настроить индексацию сайта в Google Search Console и Яндекс.Вебмастере.
+- [x] Настроить индексацию сайта в Google Search Console и Яндекс.Вебмастере.
