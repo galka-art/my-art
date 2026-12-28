@@ -119,7 +119,7 @@ thumbnail: null
 
 (news-2026-12-15-new-works)=
 ## Пополнение коллекции
-{icon}`fa6-solid:calendar-days` 15.12.2026 <a href="../watercolor/"><img src="https://img.shields.io/badge/Галерея-Пополнение-b45309?logo=krita&logoColor=white" alt="Галерея Пополнение" style="display:inline; vertical-align:middle;"></a>
+{icon}`fa6-solid:calendar-days` 15.12.2026 <a href="./watercolor/"><img src="https://img.shields.io/badge/Галерея-Пополнение-b45309?logo=krita&logoColor=white" alt="Галерея Пополнение" style="display:inline; vertical-align:middle;"></a>
 
 Коллекция галереи пополнилась сразу девятью новыми произведениями:
 
@@ -133,7 +133,7 @@ thumbnail: null
 
 (news-2026-12-13)=
 ## Открытие зала графики
-{icon}`fa6-solid:calendar-days` 13.12.2026 <a href="../graphics/"><img src="https://img.shields.io/badge/Графика-Открытие_зала-b45309?logo=krita&logoColor=white" alt="Графика Открытие зала" style="display:inline; vertical-align:middle;"></a>
+{icon}`fa6-solid:calendar-days` 13.12.2026 [![Графика Открытие зала](https://img.shields.io/badge/Графика-Открытие_зала-b45309?logo=krita&logoColor=white)](./graphics/)
 
 В галерее открылся второй зал – **Графика**, объединивший одиннадцать чёрно-белых иллюстраций в четырёх тематических комнатах:
 * **Архитектура** (2 работы)
@@ -150,7 +150,7 @@ thumbnail: null
 
 (news-2026-12-12)=
 ## Первая экспозиция: открытие зала **Акварель**
-{icon}`fa6-solid:calendar-days` 12.12.2026 <a href="../watercolor/"><img src="https://img.shields.io/badge/Акварель-Открытие_галереи-b45309?logo=krita&logoColor=white" alt="Акварель Открытие галереи" style="display:inline; vertical-align:middle;"></a>
+{icon}`fa6-solid:calendar-days` 12.12.2026 [![Акварель Открытие галереи](https://img.shields.io/badge/Акварель-Открытие_галереи-b45309?logo=krita&logoColor=white)](./watercolor/)
 
 Галерея открыла свои виртуальные двери для первых посетителей! В экспозицию вошли **15 акварельных работ**, распределённых по четырём комнатам:
 * **Пейзаж** – 5 работ (от льдов Байкала и Антарктики до водопадов Узуд).
