@@ -119,7 +119,7 @@ thumbnail: null
 
 (news-2026-12-15-new-works)=
 ## Пополнение коллекции
-{icon}`fa6-solid:calendar-days` 15.12.2026 <a href="./watercolor/"><img src="https://img.shields.io/badge/Галерея-Пополнение-b45309?logo=krita&logoColor=white" alt="Галерея Пополнение" style="display:inline; vertical-align:middle;"></a>
+{icon}`fa6-solid:calendar-days` 15.12.2026 [![Галерея Пополнение](https://img.shields.io/badge/Галерея-Пополнение-b45309?logo=krita&logoColor=white)](./watercolor/)
 
 Коллекция галереи пополнилась сразу девятью новыми произведениями:
 
