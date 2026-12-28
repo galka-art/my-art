@@ -13,6 +13,32 @@ thumbnail: null
 ---
 
 
+(news-2026-12-28-mediterranean-coast)=
+## Новая акварель **Белые дома у моря**
+{icon}`fa6-solid:calendar-days` 28.12.2026 [![Новая работа](https://img.shields.io/badge/Акварель-Новая_работа-b45309?logo=krita&logoColor=white)](watercolor/landscape.md)
+
+::::{grid} 1 1 12 12
+
+:::{grid-item}
+:columns: 3
+![Белые средиземноморские дома на каменной набережной у синего моря и парусник вдалеке, акварель на бумаге](watercolor/landscape/mediterranean-coast.webp)
+:::
+
+:::{grid-item}
+:columns: 9
+Экспозицию акварельных пейзажей пополнила новая работа – **Белые дома у моря**.
+
+* **Зал:** [Акварель → Пейзаж](watercolor/landscape.md)
+* **Формат:** WebP
+* **Бумага:** BAOHONG (210 x 297)
+
+[Смотреть все акварельные пейзажи →](watercolor/landscape.md)
+:::
+
+::::
+
+---
+
 (news-2026-12-26)=
 ## Оптимизация галереи для поиска
 {icon}`fa6-solid:calendar-days` 26.12.2026
@@ -66,7 +92,7 @@ thumbnail: null
 :columns: 9
 В морской зал акварели добавлена новая работа – **Две яхты**.
 
-* **Зал:** [Акварель – Море](watercolor/sea.md)
+* **Зал:** [Акварель → Море](watercolor/sea.md)
 * **Формат:** WebP
 * **Бумага:** BAOHONG (210 x 297)
 \
@@ -93,7 +119,7 @@ thumbnail: null
 
 (news-2026-12-15-new-works)=
 ## Пополнение коллекции
-{icon}`fa6-solid:calendar-days` 15.12.2026
+{icon}`fa6-solid:calendar-days` 15.12.2026 <a href="../watercolor/"><img src="https://img.shields.io/badge/Галерея-Пополнение-b45309?logo=krita&logoColor=white" alt="Галерея Пополнение" style="display:inline; vertical-align:middle;"></a>
 
 Коллекция галереи пополнилась сразу девятью новыми произведениями:
 
@@ -107,7 +133,7 @@ thumbnail: null
 
 (news-2026-12-13)=
 ## Открытие зала графики
-{icon}`fa6-solid:calendar-days` 13.12.2026
+{icon}`fa6-solid:calendar-days` 13.12.2026 <a href="../graphics/"><img src="https://img.shields.io/badge/Графика-Открытие_зала-b45309?logo=krita&logoColor=white" alt="Графика Открытие зала" style="display:inline; vertical-align:middle;"></a>
 
 В галерее открылся второй зал – **Графика**, объединивший одиннадцать чёрно-белых иллюстраций в четырёх тематических комнатах:
 * **Архитектура** (2 работы)
@@ -124,7 +150,7 @@ thumbnail: null
 
 (news-2026-12-12)=
 ## Первая экспозиция: открытие зала **Акварель**
-{icon}`fa6-solid:calendar-days` 12.12.2026
+{icon}`fa6-solid:calendar-days` 12.12.2026 <a href="../watercolor/"><img src="https://img.shields.io/badge/Акварель-Открытие_галереи-b45309?logo=krita&logoColor=white" alt="Акварель Открытие галереи" style="display:inline; vertical-align:middle;"></a>
 
 Галерея открыла свои виртуальные двери для первых посетителей! В экспозицию вошли **15 акварельных работ**, распределённых по четырём комнатам:
 * **Пейзаж** – 5 работ (от льдов Байкала и Антарктики до водопадов Узуд).
